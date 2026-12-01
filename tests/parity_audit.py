@@ -356,7 +356,7 @@ def main() -> int:
     suite_results = run_suites() if args.tests else []
 
     failed = [r for r in RESULTS if not r["ok"] and not r["warn"]]
-    warns = [r for r in RESULTS if r["warn"]]
+    warns = [r for r in RESULTS if r["warn"] and not r["ok"]]
     passed = len(RESULTS) - len(failed) - len(warns)
 
     if args.json:
@@ -367,7 +367,7 @@ def main() -> int:
     else:
         if not args.quiet:
             for r in RESULTS:
-                mark = "WARN" if r["warn"] else ("OK  " if r["ok"] else "FAIL")
+                mark = "OK  " if r["ok"] else ("WARN" if r["warn"] else "FAIL")
                 print(f"{mark} [{r['group']}] {r['name']}"
                       + (f" — {r['detail']}" if r["detail"] and (r["warn"] or not r["ok"]) else ""))
         for r in failed:
