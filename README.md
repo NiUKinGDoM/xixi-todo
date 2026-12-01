@@ -399,6 +399,28 @@ run_tests.bat
 合计 **273 项**。另有 `tests/gui_*.py` 一组真实窗口探针：交互巡检、按钮命中、
 文件对话框、动效量化、性能基线、开关状态同步、含 GUI 的更新/安装流程等。
 
+### 双端一致性与 Bug 巡检
+
+一个入口检查电脑版与手机版是否对齐，并扫已知坑位：
+
+```bash
+python tests/parity_audit.py            # 静态巡检（67 项：模型/功能/WebDAV/回归；加 --tests 共 75 项）
+python tests/parity_audit.py --tests    # 附带跑 8 套现有对照测试（推荐）
+python tests/parity_audit.py --json     # 机器可读输出，便于 CI
+```
+
+检查四类问题：
+
+| 类别 | 覆盖 |
+|---|---|
+| 数据模型 | Todo 字段两端齐全、手机 `toJson` 13 字段不丢、核心字段可序列化 |
+| 功能开关 | 快速语法 13 条规则、筛选三档、优先级三档、重复五档、增删改查/置顶/备份 |
+| WebDAV 契约 | 文件名/meta/时间戳/Basic 认证/PROPFIND、301 兼容、覆盖前备份、force 下载、meta=0 保护 |
+| 已知 bug 回归 | 版本号公式与清单一致、callApi 数组展开、自绘弹窗、保存失败看返回值、日志格式、截图不落桌面、Liquid 依赖 |
+
+退出码：`0` = 无失败（允许 WARN 提醒），`1` = 有失败项。`--tests` 把所有
+`test_*parity.py` 串起来跑，任何一套失败都会让退出码非零。
+
 界面截图与真实窗口抓图：
 
 ```bash
