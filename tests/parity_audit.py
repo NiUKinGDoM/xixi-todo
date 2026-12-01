@@ -33,6 +33,7 @@ FILES = {
     "手机 QuickInput.kt": APP / "data/QuickInput.kt",
     "手机 TodoApp.kt": APP / "ui/TodoApp.kt",
     "手机 TodoScreens.kt": APP / "ui/TodoScreens.kt",
+    "手机 TodoChrome.kt": APP / "ui/TodoChrome.kt",
     "手机 LiquidGlass.kt": APP / "ui/liquid/LiquidGlass.kt",
     "手机 TodoDialogs.kt": APP / "ui/TodoDialogs.kt",
     "手机 build.gradle.kts": AND / "app/build.gradle.kts",
@@ -174,12 +175,21 @@ def audit_features() -> None:
         ("多选编辑", "multiSelect"),
         ("深色模式", "ThemePrefs"),
         ("完整更新日志", "Changelog"),
+        ("提醒通知", "ReminderScheduler"),
+        ("备份导出导入", "exportLauncher"),
     ]:
         check("功能-手机版", name,
               rule in app or rule in scr or rule in dlg or rule in text("手机 TodoSync.kt")
               or (APP / "data/UpdateChecker.kt").exists() and rule == "UpdateChecker"
               or (APP / "ui/theme/ThemePrefs.kt").exists() and rule == "ThemePrefs"
-              or (APP / "ui/Changelog.kt").exists() and rule == "Changelog")
+              or (APP / "ui/Changelog.kt").exists() and rule == "Changelog"
+              or (APP / "data/ReminderScheduler.kt").exists() and rule == "ReminderScheduler")
+
+    # 底栏四段：全部 / 未完成 / 已逾期 / 完成（不再有「今天」格）
+    chrome = text("手机 TodoChrome.kt") if "手机 TodoChrome.kt" in FILES else scr
+    for key in ("pending", "overdue", "done", "all"):
+        check("功能-底栏四段", f"筛选 {key}", f'"{key}"' in chrome)
+    check("功能-底栏四段", "默认页是未完成", 'mutableStateOf("pending")' in app)
 
 
 # ---------------------------------------------------------------- WebDAV 契约
