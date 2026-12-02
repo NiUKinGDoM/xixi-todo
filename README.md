@@ -40,9 +40,9 @@
 Kotlin + Compose **原生**应用，不是网页套壳。Liquid 玻璃质感（AGSL `RuntimeShader` 折射 + 模糊），
 全套手绘图标，深色模式、灵动胶囊导航、待办详情只读弹窗、长按多选批量操作。
 
-- 下载：[`xixi-todo-android.apk`](https://github.com/NiUKinGDoM/xixi-todo/releases/latest/download/xixi-todo-android.apk)（v1.0.1.0，需 Android 8.0+）
+- 下载：[`xixi-todo-android.apk`](https://github.com/NiUKinGDoM/xixi-todo/releases/latest/download/xixi-todo-android.apk)（v1.0.1.4，需 Android 8.0+）
 - 源码：与桌面版同仓库的 `../todo-android` 目录（`com.xixi.todo.nativeapp`）
-- 应用内「设置 → 检查更新」自动检查（6 小时一次），下载走国内镜像（ghfast / gh-proxy / 官网）
+- 应用内「设置 → 检查更新」自动检查（6 小时一次），应用内直接下载：自动测速选最快镜像、断点续传、下载进度条、装完即用
 - 设置 → 更新日志：内置从第一版起的全部说明，不依赖网络
 
 ### 两端数据互通（WebDAV）
