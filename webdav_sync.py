@@ -215,8 +215,10 @@ def push(cfg: SyncConfig, content: str, updated_at_ms: int) -> tuple[bool, str]:
             with _request(cfg, "PUT", _file_url(cfg, META_NAME), meta,
                           {"Content-Type": "application/json; charset=utf-8"}):
                 pass
-        except Exception:
-            pass  # 老客户端不读 meta，写不进去也不影响它用 todos.json
+        except Exception as exc:
+            # ★meta 写失败不能报成功：云端「新内容+旧时间戳」会让另一端把旧数据
+            #   反推上云覆盖新数据（真丢数据）。必须让调用方知道这次推送没完成。
+            return False, f"数据已传但时间戳写入失败：{exc}（请重试，否则另一端可能覆盖新数据）"
         return True, "已上传"
     except urllib.error.HTTPError as e:
         return False, f"HTTP {e.code}"
