@@ -910,11 +910,14 @@ class Api:
                 items = self.store.load()
                 content = json.dumps(items, ensure_ascii=False, indent=2)
                 now = int(time.time() * 1000)
+                # ★记录本次推送对应的 meta：上传期间用户可能又改了数据（save_todos 写新 meta），
+                #   若这时用旧的 now 覆盖，时间戳会回退 → 下次同步把新数据误判成旧的。
+                meta_before = webdav_sync.read_meta(self.store.path.parent)
                 ok, msg = webdav_sync.push(cfg, content, now)
                 if ok:
-                    # 上传成功才写本地时间戳：否则本地显示「已同步」，
-                    # 下次拉取会拿这个假时间跟云端比，把新数据判成旧的。
-                    webdav_sync.write_meta(self.store.path.parent, now)
+                    # 只有 meta 仍是本次推送时的值才写，避免覆盖更新的时间戳
+                    if webdav_sync.read_meta(self.store.path.parent) == meta_before:
+                        webdav_sync.write_meta(self.store.path.parent, now)
                 self._set_sync_state("ok" if ok else "error", msg, len(items))
                 _log(f"webdav push: {ok} {msg}")
                 return ok, msg
@@ -2059,7 +2062,11 @@ def _reminder_loop(api: Api, stop: threading.Event) -> None:
             kept = set()
             for k in notified:
                 parts = k.split("|")
-                if len(parts) >= 2 and parts[1] >= cutoff:
+                # ★逾期键是 id|due|overdue|提醒日，普通键是 id|due|time 或 id|due|day。
+                #   原来一律取 parts[1]（原始 due），due 在 45 天前的逾期任务今天刚提醒，
+                #   下一轮清理就把键丢了 → 每 30 秒重复弹一次，无限循环。
+                idx = 3 if len(parts) >= 4 and parts[2] == "overdue" else 1
+                if len(parts) > idx and parts[idx] >= cutoff:
                     kept.add(k)
             notified = kept
             notified_store.save(sorted(notified)[-2000:])

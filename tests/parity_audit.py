@@ -177,13 +177,17 @@ def audit_features() -> None:
         ("完整更新日志", "Changelog"),
         ("提醒通知", "ReminderScheduler"),
         ("备份导出导入", "exportLauncher"),
+        ("应用内更新", "ApkDownloader"),
+        ("开机跨天重排提醒", "BootReceiver"),
     ]:
         check("功能-手机版", name,
               rule in app or rule in scr or rule in dlg or rule in text("手机 TodoSync.kt")
               or (APP / "data/UpdateChecker.kt").exists() and rule == "UpdateChecker"
               or (APP / "ui/theme/ThemePrefs.kt").exists() and rule == "ThemePrefs"
               or (APP / "ui/Changelog.kt").exists() and rule == "Changelog"
-              or (APP / "data/ReminderScheduler.kt").exists() and rule == "ReminderScheduler")
+              or (APP / "data/ReminderScheduler.kt").exists() and rule == "ReminderScheduler"
+              or (APP / "data/ApkDownloader.kt").exists() and rule == "ApkDownloader"
+              or (APP / "data/BootReceiver.kt").exists() and rule == "BootReceiver")
 
     # 底栏四段：全部 / 未完成 / 已逾期 / 完成（不再有「今天」格）
     chrome = text("手机 TodoChrome.kt") if "手机 TodoChrome.kt" in FILES else scr
