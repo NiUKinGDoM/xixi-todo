@@ -9,9 +9,9 @@
 | 平台 | 当前版本 | 下载资产 | 说明 |
 |---|---|---|---|
 | **电脑版（Windows）** | **v1.6.3** | [`xixi-todo-setup.exe`](https://github.com/NiUKinGDoM/xixi-todo/releases/latest/download/xixi-todo-setup.exe) | 安装包约 12 MB，无需管理员权限，约 79 MB 内存 |
-| **手机版（Android）** | **v1.0.1.3**（versionCode 14） | [`xixi-todo-android.apk`](https://github.com/NiUKinGDoM/xixi-todo/releases/latest/download/xixi-todo-android.apk) | Kotlin + Compose 原生版，需 Android 8.0+ |
+| **手机版（Android）** | **v1.0.1.4**（versionCode 15） | [`xixi-todo-android.apk`](https://github.com/NiUKinGDoM/xixi-todo/releases/latest/download/xixi-todo-android.apk) | Kotlin + Compose 原生版，需 Android 8.0+ |
 
-> 两个版本号**各自独立**：桌面版走三段式 `1.6.3`，手机版走四段式 `1.0.1.3`（末位按公式由 versionCode 14 进位得到）。
+> 两个版本号**各自独立**：桌面版走三段式 `1.6.3`，手机版走四段式 `1.0.1.4`（末位按公式由 versionCode 15 进位得到）。
 > 同一个 Release 里同时提供两份资产，按上表区分，别看混。两个版本清单分别在
 > [`version.json`](version.json)（电脑版）和 [`version-android.json`](version-android.json)（手机版）。
 
