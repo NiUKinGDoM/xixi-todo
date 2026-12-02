@@ -1,7 +1,7 @@
 {
-  "version": "1.0.1.6",
-  "versionCode": 17,
+  "version": "1.0.1.7",
+  "versionCode": 18,
   "date": "2026-12-02",
-  "notes": "【修复】\n- 日月图标飞出方框：改用 DrawScope.scale 整体缩放，已渲染核对完全落在框内\n- 同步丢数据：云端时间戳写入失败不再报成功，避免另一端用旧数据覆盖\n- 提醒 reqCode 碰撞导致部分待办永不提醒；升级后旧提醒重复弹\n- 云端同步后提醒不重排；完成任务后提醒标记导致改回未完成不再提醒\n- 断点下载缺 Content-Range 校验可能拼出坏 APK；无校验头时不再信任续传\n- 桌面导出的空备份无法导入\n\n【优化】\n- 下载节点、提醒调度的并发安全与异常清理",
+  "notes": "【修复】\n- 日月图标飞出按钮边界：DrawScope.scale 默认以画布中心为 pivot，改以原点缩放；已真机截图核对两个图标都完整居中\n\n【优化】\n- 顶栏深浅色切换图标改用 Lucide 官方路径，与设置页风格统一",
   "apk": "https://github.com/NiUKinGDoM/xixi-todo/releases/latest/download/xixi-todo-android.apk"
 }
