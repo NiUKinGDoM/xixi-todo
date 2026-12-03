@@ -1,7 +1,7 @@
 {
-  "version": "1.0.2.4",
-  "versionCode": 26,
+  "version": "1.0.2.5",
+  "versionCode": 27,
   "date": "2026-12-02",
-  "notes": "【修复】\n- 胶囊玻璃效果：关掉球状折射，改成图标文字透过胶囊时被压弯变形（真机截图已核对）\n- 左右滑动切页方向\n\n【优化】\n- 设置页云同步可折叠、Toast 置顶",
+  "notes": "【修复】\n- 胶囊圆角单位 bug：底层 drawBackdrop 的 26 漏写 dp 导致变方角，已改为 26.dp（真机截图核对）\n- 胶囊玻璃：静止时图标文字清晰；按住时只有边缘折射，中间平坦\n\n【优化】\n- 云同步可折叠、Toast 置顶、左右滑切页方向",
   "apk": "https://github.com/NiUKinGDoM/xixi-todo/releases/latest/download/xixi-todo-android.apk"
 }
