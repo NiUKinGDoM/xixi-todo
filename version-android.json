@@ -1,7 +1,7 @@
 {
-  "version": "1.0.1.7",
-  "versionCode": 18,
+  "version": "1.0.1.8",
+  "versionCode": 19,
   "date": "2026-12-02",
-  "notes": "【修复】\n- 日月图标飞出按钮边界：DrawScope.scale 默认以画布中心为 pivot，改以原点缩放；已真机截图核对两个图标都完整居中\n\n【优化】\n- 顶栏深浅色切换图标改用 Lucide 官方路径，与设置页风格统一",
+  "notes": "【新增】\n- 底栏胶囊滑动时折射底下的图标和文字（图标文字层独立 backdrop，胶囊采样）\n- 拖动经过的格子即时高亮，当前页颜色不再消失\n\n【优化】\n- 拖动第一帧就点亮当前格，修正滑动初始颜色丢失",
   "apk": "https://github.com/NiUKinGDoM/xixi-todo/releases/latest/download/xixi-todo-android.apk"
 }
