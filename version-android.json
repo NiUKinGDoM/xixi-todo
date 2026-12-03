@@ -1,7 +1,7 @@
 {
-  "version": "1.0.2.1",
-  "versionCode": 23,
+  "version": "1.0.2.2",
+  "versionCode": 24,
   "date": "2026-12-02",
-  "notes": "【新增】\n- 主内容区左右滑动切换筛选页（全部/未完成/已逾期/完成）\n\n【修复】\n- 底栏图标被压扁：删除形变模拟，恢复原样\n- 玻璃弯折：按官方 LiquidBottomTabs 补全镜像层 drawBackdrop + lens\n- 设置页重复的「关于」分区\n- 滑动手势被重组打断（pointerInput key 改 Unit + rememberUpdatedState）\n- 镜像层缺 GPU 兜底可能导致低端机闪退\n【优化】\n- 左右滑动与底栏四段顺序一致，切页有轻震反馈",
+  "notes": "【新增】\n- 设置页云同步分组改为可折叠，默认收起，弹窗更矮\n\n【修复】\n- Toast 移到所有弹窗之上，检查更新/同步等提示不再被弹窗盖住\n\n【优化】\n- 折叠标题可点击展开/收起",
   "apk": "https://github.com/NiUKinGDoM/xixi-todo/releases/latest/download/xixi-todo-android.apk"
 }
