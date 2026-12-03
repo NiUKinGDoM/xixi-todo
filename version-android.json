@@ -1,7 +1,7 @@
 {
-  "version": "1.0.1.8",
-  "versionCode": 19,
+  "version": "1.0.1.9",
+  "versionCode": 20,
   "date": "2026-12-02",
-  "notes": "【新增】\n- 底栏胶囊滑动时折射底下的图标和文字（图标文字层独立 backdrop，胶囊采样）\n- 拖动经过的格子即时高亮，当前页颜色不再消失\n\n【优化】\n- 拖动第一帧就点亮当前格，修正滑动初始颜色丢失",
+  "notes": "【修复】\n- 闪退：回退嵌套离屏层，底栏恢复三层兄弟结构\n- 胶囊经过图标文字时的折射感改为图标跟随胶囊形变（零离屏，按 Liquid 知识库实现）\n- 更新慢：测速改用 Range GET 实测吞吐，加 fastly.jsdelivr 国内直连源\n- 设置页：检查更新/更新日志移到最下面\n\n【优化】\n- 拖动经过的格子即时高亮，当前页颜色不再消失",
   "apk": "https://github.com/NiUKinGDoM/xixi-todo/releases/latest/download/xixi-todo-android.apk"
 }
