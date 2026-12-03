@@ -1,7 +1,7 @@
 {
-  "version": "1.0.2.0",
-  "versionCode": 21,
+  "version": "1.0.2.1",
+  "versionCode": 23,
   "date": "2026-12-02",
-  "notes": "【修复】\n- 底栏折射改为官方 LiquidBottomTabs 方案：隐藏镜像层 + rememberCombinedBackdrop + lens 真折射\n- 设置页重复的「关于」分区已去除\n\n【优化】\n- 更新测速改 Range GET 实测吞吐，加 fastly.jsdelivr 国内直连源",
+  "notes": "【新增】\n- 主内容区左右滑动切换筛选页（全部/未完成/已逾期/完成）\n\n【修复】\n- 底栏图标被压扁：删除形变模拟，恢复原样\n- 玻璃弯折：按官方 LiquidBottomTabs 补全镜像层 drawBackdrop + lens\n- 设置页重复的「关于」分区\n- 滑动手势被重组打断（pointerInput key 改 Unit + rememberUpdatedState）\n- 镜像层缺 GPU 兜底可能导致低端机闪退\n【优化】\n- 左右滑动与底栏四段顺序一致，切页有轻震反馈",
   "apk": "https://github.com/NiUKinGDoM/xixi-todo/releases/latest/download/xixi-todo-android.apk"
 }
