@@ -1,7 +1,7 @@
 {
-  "version": "1.0.2.3",
-  "versionCode": 25,
+  "version": "1.0.2.4",
+  "versionCode": 26,
   "date": "2026-12-02",
-  "notes": "【修复】\n- 左右滑动切页方向反了：右滑回上一页、左滑进下一页\n- 胶囊液态折射的镜像层图标改靛蓝强调色，弯折效果更明显\n\n【优化】\n- 云同步可折叠、Toast 置顶",
+  "notes": "【修复】\n- 胶囊玻璃效果：关掉球状折射，改成图标文字透过胶囊时被压弯变形（真机截图已核对）\n- 左右滑动切页方向\n\n【优化】\n- 设置页云同步可折叠、Toast 置顶",
   "apk": "https://github.com/NiUKinGDoM/xixi-todo/releases/latest/download/xixi-todo-android.apk"
 }
