@@ -1,7 +1,7 @@
 {
-  "version": "1.0.2.5",
-  "versionCode": 27,
+  "version": "1.0.2.6",
+  "versionCode": 28,
   "date": "2026-12-02",
-  "notes": "【修复】\n- 胶囊圆角单位 bug：底层 drawBackdrop 的 26 漏写 dp 导致变方角，已改为 26.dp（真机截图核对）\n- 胶囊玻璃：静止时图标文字清晰；按住时只有边缘折射，中间平坦\n\n【优化】\n- 云同步可折叠、Toast 置顶、左右滑切页方向",
+  "notes": "【修复】\n- 设置弹窗展开云同步后过长、底边压到底栏：内容限高 64% 屏高\n- 胶囊折射只看得到图标、文字看不到：镜像层 blur/lens 过大把字糊没了，已降低并加粗文字\n\n【优化】\n- 云同步展开按钮改成带底色胶囊+箭头，更易发现",
   "apk": "https://github.com/NiUKinGDoM/xixi-todo/releases/latest/download/xixi-todo-android.apk"
 }
