@@ -1,8 +1,8 @@
 {
   "tag": "v1.0.3.1",
   "version": "1.0.3.1",
-  "apk": "https://github.com/NiUKinGDoM/xixi-todo-app/releases/latest/download/xixi-todo-android.apk",
-  "url": "https://github.com/NiUKinGDoM/xixi-todo-app/releases/latest/download/xixi-todo-android.apk",
+  "apk": "https://github.com/NiUKinGDoM/xixi-todo-app/releases/download/v1.0.3.1/xixi-todo-android.apk",
+  "url": "https://github.com/NiUKinGDoM/xixi-todo-app/releases/download/v1.0.3.1/xixi-todo-android.apk",
   "notes": "【新增】\n- 更新功能完全对齐徒步小记：签名 SHA-256 校验、断点续传状态机、串行节点策略、version.json 新结构\n\n【修复】\n- FileProvider 补 cache-path 配置，否则新下载目录的安装包无法拉起安装器\n- 缓存脏节点自动跳过，不再误报\"已是最新\"\n\n【优化】\n- 下载状态应用级保存，关弹窗仍在跑；校验通过自动拉起安装器",
   "published": "2026-12-04T15:50:00",
   "versionCode": 34,
