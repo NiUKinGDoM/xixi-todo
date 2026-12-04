@@ -8,14 +8,14 @@
 
 | 平台 | 当前版本 | 下载资产 | 说明 |
 |---|---|---|---|
-| **电脑版（Windows）** | **v1.6.3** | [`xixi-todo-setup.exe`](https://github.com/NiUKinGDoM/xixi-todo/releases/latest/download/xixi-todo-setup.exe) | 安装包约 12 MB，无需管理员权限，约 79 MB 内存 |
-| **手机版（Android）** | **v1.0.2.5**（versionCode 27） | [`xixi-todo-android.apk`](https://github.com/NiUKinGDoM/xixi-todo/releases/latest/download/xixi-todo-android.apk) | Kotlin + Compose 原生版，需 Android 8.0+ |
+| **电脑版（Windows）** | **v1.6.3** | [`xixi-todo-setup.exe`](https://github.com/NiUKinGDoM/xixi-todo-desktop/releases/latest/download/xixi-todo-setup.exe) | 安装包约 12 MB，无需管理员权限，约 79 MB 内存 |
+| **手机版（Android）** | **v1.0.2.7**（versionCode 29） | [`xixi-todo-android.apk`](https://github.com/NiUKinGDoM/xixi-todo-app/releases/latest/download/xixi-todo-android.apk) | Kotlin + Compose 原生版，需 Android 8.0+ |
 
-> 两个版本号**各自独立**：桌面版走三段式 `1.6.3`，手机版走四段式 `1.0.2.5`（末位按公式由 versionCode 27 进位得到）。
+> 两个版本号**各自独立**：桌面版走三段式 `1.6.3`，手机版走四段式 `1.0.2.7`（末位按公式由 versionCode 29 进位得到）。
 > 同一个 Release 里同时提供两份资产，按上表区分，别看混。两个版本清单分别在
 > [`version.json`](version.json)（电脑版）和 [`version-android.json`](version-android.json)（手机版）。
 
-> 各版本的详细更新说明见 [GitHub Releases](https://github.com/NiUKinGDoM/xixi-todo/releases)，
+> 各版本的详细更新说明见 [GitHub Releases](https://github.com/NiUKinGDoM/xixi-todo-desktop/releases)，
 > 应用内也能在「设置 → 更新日志」查看手机版完整历史。
 
 ## 电脑版预览
@@ -40,7 +40,7 @@
 Kotlin + Compose **原生**应用，不是网页套壳。Liquid 玻璃质感（AGSL `RuntimeShader` 折射 + 模糊），
 全套手绘图标，深色模式、灵动胶囊导航、待办详情只读弹窗、长按多选批量操作。
 
-- 下载：[`xixi-todo-android.apk`](https://github.com/NiUKinGDoM/xixi-todo/releases/latest/download/xixi-todo-android.apk)（v1.0.2.0，需 Android 8.0+）
+- 下载：[`xixi-todo-android.apk`](https://github.com/NiUKinGDoM/xixi-todo-app/releases/latest/download/xixi-todo-android.apk)（v1.0.2.0，需 Android 8.0+）
 - 源码：与桌面版同仓库的 `../todo-android` 目录（`com.xixi.todo.nativeapp`）
 - 应用内「设置 → 检查更新」自动检查（6 小时一次），应用内直接下载：自动测速选最快镜像、断点续传、下载进度条、装完即用
 - 设置 → 更新日志：内置从第一版起的全部说明，不依赖网络
@@ -63,7 +63,7 @@ Kotlin + Compose **原生**应用，不是网页套壳。Liquid 玻璃质感（A
 
 ## 电脑版安装
 
-从 **[Releases](https://github.com/NiUKinGDoM/xixi-todo/releases/latest)** 下载
+从 **[Releases](https://github.com/NiUKinGDoM/xixi-todo-desktop/releases/latest)** 下载
 `xixi-todo-setup.exe`，双击安装：
 
 - 装到 `%LOCALAPPDATA%\Programs\XiXiTodo`，**不需要管理员权限**，不弹 UAC
@@ -198,7 +198,7 @@ github.moeyy.xyz / gh.llkk.cc / GitHub 官方，六路并行探速后挑最快�
 4. `git add -A` → commit → push
 5. 创建 Release（tag = `v版本号`），上传安装包为**固定资产名** `xixi-todo-setup.exe`
 6. 清 jsDelivr 缓存：
-   `curl "https://purge.jsdelivr.net/gh/NiUKinGDoM/xixi-todo@main/version.json"`
+   `curl "https://purge.jsdelivr.net/gh/NiUKinGDoM/xixi-todo-desktop@main/version.json"`
 7. 复核远程 `version.json` 和 `releases/latest` 都已是新版本
 
 资产名保持固定，配合 `releases/latest/download/xixi-todo-setup.exe`，

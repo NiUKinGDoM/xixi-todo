@@ -1291,7 +1291,7 @@
      所以按「jsDelivr → gh-proxy → ghfast → GitHub raw」顺序依次尝试，
      任何一个成功即返回。全部失败则视为网络问题，不打扰用户。 */
 
-  var REPO = 'NiUKinGDoM/xixi-todo';
+  var REPO = 'NiUKinGDoM/xixi-todo-desktop';
   // 顺序说明：raw 永远是最新的，放第一位保证发版后立刻生效
   // （jsDelivr 对 @main 有最长 12 小时缓存，放后面做兜底）
   // 顺序有讲究：jsDelivr 对 @main 有最长 12 小时缓存，发版后可能还返回旧清单，

@@ -1,7 +1,7 @@
 {
-  "version": "1.0.2.6",
-  "versionCode": 28,
+  "version": "1.0.2.7",
+  "versionCode": 29,
   "date": "2026-12-02",
-  "notes": "【修复】\n- 设置弹窗展开云同步后过长、底边压到底栏：内容限高 64% 屏高\n- 胶囊折射只看得到图标、文字看不到：镜像层 blur/lens 过大把字糊没了，已降低并加粗文字\n\n【优化】\n- 云同步展开按钮改成带底色胶囊+箭头，更易发现",
-  "apk": "https://github.com/NiUKinGDoM/xixi-todo/releases/latest/download/xixi-todo-android.apk"
+  "notes": "【新增】\n- 进软件自动检测更新（去掉 6 小时节流）\n\n【修复】\n- 软件内「更新日志」补齐到最新版，不再显示旧内容\n\n【优化】\n- 独立仓库 xixi-todo-app，与电脑版彻底分开",
+  "apk": "https://github.com/NiUKinGDoM/xixi-todo-app/releases/latest/download/xixi-todo-android.apk"
 }
