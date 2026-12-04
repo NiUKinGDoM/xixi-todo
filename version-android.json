@@ -1,10 +1,10 @@
 {
-  "tag": "v1.0.3.3",
-  "version": "1.0.3.3",
-  "apk": "https://github.com/NiUKinGDoM/xixi-todo-app/releases/download/v1.0.3.3/xixi-todo-android.apk",
-  "url": "https://github.com/NiUKinGDoM/xixi-todo-app/releases/download/v1.0.3.3/xixi-todo-android.apk",
-  "notes": "【新增】\n- 更新源增加 raw 直连为第一优先级\n\n【修复】\n- 收不到更新：jsDelivr 三节点缓存污染（1.0.2.7/1.0.3.2/1.0.3.1），\n  raw 直连源不再被脏 CDN 带偏\n\n【优化】\n- 节点全脏时也能拿到准确的版本清单",
-  "published": "2026-12-04T16:10:00",
-  "versionCode": 36,
+  "tag": "v1.0.3.5",
+  "version": "1.0.3.5",
+  "apk": "https://github.com/NiUKinGDoM/xixi-todo-app/releases/download/v1.0.3.5/xixi-todo-android.apk",
+  "url": "https://github.com/NiUKinGDoM/xixi-todo-app/releases/download/v1.0.3.5/xixi-todo-android.apk",
+  "notes": "【修复】\n- 拖动折射角度：底栏整体换官方尺寸(64dp/4dp/56dp)与 lens 配方，liquid 四文件未动\n- 胶囊 blur 糊住图标文字：去掉 blur\n\n【优化】\n- 25 条回归 bug 静态巡检脚本，防止历史坑复发",
+  "published": "2026-12-04T16:35:00",
+  "versionCode": 38,
   "date": "2026-12-04"
 }
