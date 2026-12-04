@@ -1,7 +1,10 @@
 {
-  "version": "1.0.3.0",
-  "versionCode": 33,
-  "date": "2026-12-02",
-  "notes": "【新增】\n- 更新功能照徒步小记改：检测更新弹窗样式、更新日志折叠、离线判断、浏览器下载兜底\n\n【修复】\n- 胶囊折射歪：镜像层与实体图标层几何完全对齐（之前镜像层上移3dp右移6dp）\n- 列表滚动卡顿：行卡片轻量绘制、去掉 spring 动画、回调 @Stable\n\n【优化】\n- 镜像层 lens 改 pressProgress 驱动，静止时不扭曲图标",
-  "apk": "https://github.com/NiUKinGDoM/xixi-todo-app/releases/latest/download/xixi-todo-android.apk"
+  "tag": "v1.0.3.1",
+  "version": "1.0.3.1",
+  "apk": "https://github.com/NiUKinGDoM/xixi-todo-app/releases/latest/download/xixi-todo-android.apk",
+  "url": "https://github.com/NiUKinGDoM/xixi-todo-app/releases/latest/download/xixi-todo-android.apk",
+  "notes": "【新增】\n- 更新功能完全对齐徒步小记：签名 SHA-256 校验、断点续传状态机、串行节点策略、version.json 新结构\n\n【修复】\n- FileProvider 补 cache-path 配置，否则新下载目录的安装包无法拉起安装器\n- 缓存脏节点自动跳过，不再误报\"已是最新\"\n\n【优化】\n- 下载状态应用级保存，关弹窗仍在跑；校验通过自动拉起安装器",
+  "published": "2026-12-04T15:50:00",
+  "versionCode": 34,
+  "date": "2026-12-04"
 }
