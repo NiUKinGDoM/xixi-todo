@@ -1,10 +1,10 @@
 {
-  "tag": "v1.0.3.5",
-  "version": "1.0.3.5",
-  "apk": "https://github.com/NiUKinGDoM/xixi-todo-app/releases/download/v1.0.3.5/xixi-todo-android.apk",
-  "url": "https://github.com/NiUKinGDoM/xixi-todo-app/releases/download/v1.0.3.5/xixi-todo-android.apk",
-  "notes": "【修复】\n- 拖动折射角度：底栏整体换官方尺寸(64dp/4dp/56dp)与 lens 配方，liquid 四文件未动\n- 胶囊 blur 糊住图标文字：去掉 blur\n\n【优化】\n- 25 条回归 bug 静态巡检脚本，防止历史坑复发",
-  "published": "2026-12-04T16:35:00",
-  "versionCode": 38,
+  "tag": "v1.0.3.6",
+  "version": "1.0.3.6",
+  "apk": "https://github.com/NiUKinGDoM/xixi-todo-app/releases/download/v1.0.3.6/xixi-todo-android.apk",
+  "url": "https://github.com/NiUKinGDoM/xixi-todo-app/releases/download/v1.0.3.6/xixi-todo-android.apk",
+  "notes": "【修复】\n- 胶囊不居中：宽度改占满一格(tabWidth)，图标文字正好在几何中心\n- 胶囊下方横线：镜像层 y 与胶囊对齐，底边不再露出\n\n【优化】\n- 设置页去掉震动反馈开关，默认震动",
+  "published": "2026-12-04T16:50:00",
+  "versionCode": 39,
   "date": "2026-12-04"
 }
