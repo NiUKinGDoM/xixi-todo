@@ -1,22 +1,20 @@
-# xixiの待办清单
+# xixiの待办清单 · 电脑版（Windows）
 
-一个待办清单，两个平台，**数据互通**：Windows 桌面版 + Android 手机版。
-两端填同一份 WebDAV 配置，共用云端 `xixi-todo/todos.json`，一边改另一边拉取就能看到。
-桌面版是扁平化视觉（纯色底、1px 分隔线、单一强调色）；手机版是 Liquid 玻璃质感（真折射 + 手绘图标）。
+Windows 桌面客户端。**手机版是独立仓库**：[NiUKinGDoM/xixi-todo-app](https://github.com/NiUKinGDoM/xixi-todo-app)。
+两端填同一份 WebDAV 配置即可数据互通，共用云端 `xixi-todo/todos.json`。
+本仓库只放电脑版代码与发布资产；手机版请去 App 仓库。
 
 ## 当前版本与下载
 
 | 平台 | 当前版本 | 下载资产 | 说明 |
 |---|---|---|---|
 | **电脑版（Windows）** | **v1.6.3** | [`xixi-todo-setup.exe`](https://github.com/NiUKinGDoM/xixi-todo-desktop/releases/latest/download/xixi-todo-setup.exe) | 安装包约 12 MB，无需管理员权限，约 79 MB 内存 |
-| **手机版（Android）** | **v1.0.2.7**（versionCode 29） | [`xixi-todo-android.apk`](https://github.com/NiUKinGDoM/xixi-todo-app/releases/latest/download/xixi-todo-android.apk) | Kotlin + Compose 原生版，需 Android 8.0+ |
 
-> 两个版本号**各自独立**：桌面版走三段式 `1.6.3`，手机版走四段式 `1.0.2.7`（末位按公式由 versionCode 29 进位得到）。
-> 同一个 Release 里同时提供两份资产，按上表区分，别看混。两个版本清单分别在
-> [`version.json`](version.json)（电脑版）和 [`version-android.json`](version-android.json)（手机版）。
-
-> 各版本的详细更新说明见 [GitHub Releases](https://github.com/NiUKinGDoM/xixi-todo-desktop/releases)，
-> 应用内也能在「设置 → 更新日志」查看手机版完整历史。
+> 版本清单见 [`version.json`](version.json)。详细更新说明见
+> [GitHub Releases](https://github.com/NiUKinGDoM/xixi-todo-desktop/releases)。
+>
+> **手机版（Android）** 已拆到独立仓库 [xixi-todo-app](https://github.com/NiUKinGDoM/xixi-todo-app)，
+> 版本号、APK、更新日志都在那边，本仓库不再提供手机版资产。
 
 ## 电脑版预览
 
@@ -35,31 +33,20 @@
 
 ---
 
-## 手机版（Android）
+## 与手机版的关系
 
-Kotlin + Compose **原生**应用，不是网页套壳。Liquid 玻璃质感（AGSL `RuntimeShader` 折射 + 模糊），
-全套手绘图标，深色模式、灵动胶囊导航、待办详情只读弹窗、长按多选批量操作。
+两个平台**分别发版、各自独立**：
 
-- 下载：[`xixi-todo-android.apk`](https://github.com/NiUKinGDoM/xixi-todo-app/releases/latest/download/xixi-todo-android.apk)（v1.0.2.0，需 Android 8.0+）
-- 源码：与桌面版同仓库的 `../todo-android` 目录（`com.xixi.todo.nativeapp`）
-- 应用内「设置 → 检查更新」自动检查（6 小时一次），应用内直接下载：自动测速选最快镜像、断点续传、下载进度条、装完即用
-- 设置 → 更新日志：内置从第一版起的全部说明，不依赖网络
-
-### 两端数据互通（WebDAV）
-
-两端填**同一份** WebDAV 配置即可互通，不用另一个账号：
-
-| 设置项 | 电脑版 | 手机版 |
+| 项目 | 本仓库（电脑版） | [xixi-todo-app](https://github.com/NiUKinGDoM/xixi-todo-app)（手机版） |
 |---|---|---|
-| 服务器地址 | 设置 → 云同步 → 服务器地址 | 设置 → WebDAV → 服务器地址 |
-| 账号 | 同上 | 同上 |
-| 应用密码 | 同上（不是登录密码） | 同上（不是登录密码） |
-| 云端文件 | `xixi-todo/todos.json` + `todos.meta.json` | 同一份 |
+| 平台 | Windows | Android 8.0+ |
+| 技术 | Python + WebView2 | Kotlin + Compose 原生 |
+| 版本 | 三段式 `1.6.3` | 四段式（末位由 versionCode 进位） |
+| 安装包 | `xixi-todo-setup.exe` | `xixi-todo-android.apk` |
+| 更新清单 | `version.json` | `version-android.json` |
+| 视觉 | 扁平化（纯色底、1px 分隔线） | Liquid 玻璃（真折射 + 手绘图标） |
 
-- 一边改动会自动上传（防抖 2 秒）；另一边拉取即可看到最新数据
-- 手动操作语义两端一致：**从云端下载＝用云端覆盖本地**、**上传到云端＝用本地覆盖云端**、自动同步＝谁新用谁
-- 覆盖前自动备份，本地时间戳丢失时保护本地数据不被空云端冲掉
-- 坚果云：`https://dav.jianguoyun.com/dav`，账号填邮箱、密码填「应用密码」
+两端通过 WebDAV 共用同一份 `todos.json`，配置填一样即可互通。具体互通规则见下方「两端数据互通」。
 
 ## 电脑版安装
 
