@@ -1,7 +1,7 @@
 {
-  "version": "1.0.2.8",
-  "versionCode": 30,
+  "version": "1.0.3.0",
+  "versionCode": 33,
   "date": "2026-12-02",
-  "notes": "【修复】\n- 胶囊折射歪：镜像层补 panelOffset 跟手位移，图文布局与实体层完全对齐\n\n【优化】\n- 启动即查更新、独立仓库 xixi-todo-app",
+  "notes": "【新增】\n- 更新功能照徒步小记改：检测更新弹窗样式、更新日志折叠、离线判断、浏览器下载兜底\n\n【修复】\n- 胶囊折射歪：镜像层与实体图标层几何完全对齐（之前镜像层上移3dp右移6dp）\n- 列表滚动卡顿：行卡片轻量绘制、去掉 spring 动画、回调 @Stable\n\n【优化】\n- 镜像层 lens 改 pressProgress 驱动，静止时不扭曲图标",
   "apk": "https://github.com/NiUKinGDoM/xixi-todo-app/releases/latest/download/xixi-todo-android.apk"
 }
