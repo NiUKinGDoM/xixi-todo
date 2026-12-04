@@ -1,7 +1,7 @@
 {
-  "version": "1.0.2.7",
-  "versionCode": 29,
+  "version": "1.0.2.8",
+  "versionCode": 30,
   "date": "2026-12-02",
-  "notes": "【新增】\n- 进软件自动检测更新（去掉 6 小时节流）\n\n【修复】\n- 软件内「更新日志」补齐到最新版，不再显示旧内容\n\n【优化】\n- 独立仓库 xixi-todo-app，与电脑版彻底分开",
+  "notes": "【修复】\n- 胶囊折射歪：镜像层补 panelOffset 跟手位移，图文布局与实体层完全对齐\n\n【优化】\n- 启动即查更新、独立仓库 xixi-todo-app",
   "apk": "https://github.com/NiUKinGDoM/xixi-todo-app/releases/latest/download/xixi-todo-android.apk"
 }
